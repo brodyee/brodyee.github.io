@@ -19,3 +19,4 @@
 - CSU Statistics Department Travel Award 2026
 - CBMS Conference Travel Award 2023
 - CSU Statistics Department First Year Scholarship 2022
+- EMU Sandra J. Lobbestael Scholarship 2019
