@@ -15,10 +15,11 @@
   <body>
     <div class="wrapper">
       <header>
-        <h1><a href="{{ "/" | absolute_url }}">{{ page.title | default: site.github.repository_name }}</a></h1>
+        <h1><a href="{{ "/" | absolute_url }}">{{ page.title | default: site.title | default: site.github.repository_name }}</a></h1>
 
-        {% if site.logo %}
-        <img src="{{ page.logo | relative_url }}" alt="Photo of Brody Erlandson" />
+        {% assign display_logo = page.logo | default: site.logo %}
+        {% if display_logo %}
+        <img src="{{ display_logo | relative_url }}" alt="Photo of Brody Erlandson" />
 
         <div class="profile-links">
         <a
@@ -49,7 +50,7 @@
      </div>
     {% endif %}
 
-        <p>{{ page.description | default: site.github.project_tagline }}</p>
+        <p>{{ page.description | default: site.description | default: site.github.project_tagline }}</p>
 
         {% if site.github.is_project_page %}
         <p class="view"><a href="{{ page.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>

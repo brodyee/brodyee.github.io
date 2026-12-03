@@ -1,7 +1,7 @@
 ---
 title: "Courses"
 permalink: /Courses/
-logo: ../picOfMe1.PNG
+logo: ../headshot.png
 description: |
   M.S. in Data Science at U of M <br />
   B.S. in Mathematics at EMU
