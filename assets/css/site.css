@@ -1,0 +1,14 @@
+@media (min-width: 960px) {
+  .wrapper {
+    width: min(1400px, calc(100% - 64px));
+  }
+
+  .wrapper > header {
+    width: 300px;
+  }
+
+  .wrapper > section,
+  .wrapper > .custom_section {
+    width: calc(100% - 360px);
+  }
+}
