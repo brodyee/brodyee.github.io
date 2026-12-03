@@ -1,0 +1,6 @@
+- Helped run and orginize SOARS in Fall 2026
+- Organized a JSM 2026 Topic Contributed Session "Advances in Methodology for Complex Medical Trial Designs"
+- Talk to Colorado State Statistics Undergraduate Students about internships
+- Helped run and orginize SOARS in Fall 2023
+- Helped run and orginize Student Organized Activities and Research Seminars (SOARS) in Spring 2023
+- Graduate Student Peer Mentor at University of Michigan Statistics Department in Fall 2021

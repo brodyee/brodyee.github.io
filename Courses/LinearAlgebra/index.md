@@ -9,7 +9,9 @@ description: |
   <a href="https://brodyee.github.io/Courses/LinearAlgebra/Assignments" >Assignments</a>
 ---
 
-# Done
+# Dates and Topics
+
+## Completed
 
   - **May 10<sup>th</sup>**: Syllabus; System of Linear Equations; and Vectors, Matrices, Homogeneous Systems, and Null Space.
   - **May 12<sup>th</sup>**: More on Vectors, Linear Combinations, and Spanning Sets.
@@ -31,6 +33,6 @@ description: |
   - **July 7<sup>th</sup>**: Least Squares.
   - **July 12<sup>th</sup>**: Exam 2 Review and Questions. [Final Exam Practice](https://brodyee.github.io/Courses/LinearAlgebra/lectureNotes/finalExamReview.pdf) and [Final Exam Practice Solutions](https://brodyee.github.io/Courses/LinearAlgebra/lectureNotes/finalExamReviewSol.pdf)
   
-# Coming Up
+## Coming Up
 
   - **July 14<sup>th</sup>**: *Final Exam*
